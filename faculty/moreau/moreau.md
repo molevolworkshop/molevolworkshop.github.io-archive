@@ -10,12 +10,11 @@ permalink: /faculty-moreau/
 May 21 to May 24,2026
 
 ### Contact Info
-[Moreau Lab website](https://www.moreaulab.entomology.cornell.edu/team/corrie-moreau/)
+[Bio](https://www.moreaulab.entomology.cornell.edu/team/corrie-moreau/)
 
-### Contact Info 
 E-mail: [corrie.moreau@cornell.edu](mailto:corrie.moreau@cornell.edu)  
 
-Bluesky: [https://bsky.app/profile/corriemoreau.bsky.social](https://bsky.app/profile/corriemoreau.bsky.social
+Bluesky: [https://bsky.app/profile/corriemoreau.bsky.social](https://bsky.app/profile/corriemoreau.bsky.social)
 
 LinkedIn: [https://www.linkedin.com/in/corrie-moreau-32576a111](https://www.linkedin.com/in/corrie-moreau-32576a111) 
 
@@ -29,5 +28,5 @@ Department of Entomology and Department of Ecology and Evolutionary Biology
 
 Ithaca, New York 14850 U.S.A.  
 
-### Institutional home page 
+### Lab home page 
 [https://www.moreaulab.entomology.cornell.edu/](https://www.moreaulab.entomology.cornell.edu/)

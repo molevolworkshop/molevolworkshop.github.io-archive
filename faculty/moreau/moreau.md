@@ -12,18 +12,13 @@ May 21 to May 24,2026
 ### Contact Info
 [Bio](https://www.moreaulab.entomology.cornell.edu/team/corrie-moreau/) \
 E-mail: [corrie.moreau@cornell.edu](mailto:corrie.moreau@cornell.edu)  \
-Bluesky: [https://bsky.app/profile/corriemoreau.bsky.social](https://bsky.app/profile/corriemoreau.bsky.social)
+Bluesky: [https://bsky.app/profile/corriemoreau.bsky.social](https://bsky.app/profile/corriemoreau.bsky.social) \
+LinkedIn: [https://www.linkedin.com/in/corrie-moreau-32576a111](https://www.linkedin.com/in/corrie-moreau-32576a111) \
 
-LinkedIn: [https://www.linkedin.com/in/corrie-moreau-32576a111](https://www.linkedin.com/in/corrie-moreau-32576a111) 
-
-Cornell University
-
-Department of Entomology and Department of Ecology and Evolutionary Biology 
-
-129 Garden Ave
-
-3129 Comstock Hall 
-
+**Cornell University** \
+Department of Entomology and Department of Ecology and Evolutionary Biology \
+129 Garden Ave \
+3129 Comstock Hall \
 Ithaca, New York 14850 U.S.A.  
 
 ### Lab home page 

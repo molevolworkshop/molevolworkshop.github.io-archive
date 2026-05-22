@@ -11,7 +11,7 @@ May 21 to May 24,2026
 
 ### Contact Info
 [Bio](https://www.moreaulab.entomology.cornell.edu/team/corrie-moreau/) \
-E-mail: [corrie.moreau@cornell.edu](mailto:corrie.moreau@cornell.edu)  <p>&nbsp;</>
+E-mail: [corrie.moreau@cornell.edu](mailto:corrie.moreau@cornell.edu)  \
 Bluesky: [https://bsky.app/profile/corriemoreau.bsky.social](https://bsky.app/profile/corriemoreau.bsky.social)
 
 LinkedIn: [https://www.linkedin.com/in/corrie-moreau-32576a111](https://www.linkedin.com/in/corrie-moreau-32576a111) 

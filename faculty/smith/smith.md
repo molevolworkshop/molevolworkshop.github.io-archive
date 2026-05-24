@@ -14,8 +14,8 @@ E-mail: [ms4438@msstate.edu](mailto:ms4438@msstate.edu)
 
 Address: Current: Mississippi State University
 
-### Lecture slides (2024)
-Machine Learning [MachineLearning]({{ site.baseurl }}/faculty/smith/pdf/MachineLearning_MOLE_2024.pdf)
+### Lecture slides (2026)
+Machine Learning [MachineLearning]({{ site.baseurl }}/faculty/smith/pdf/WoodsHole_2026_Smith.pdf)
 
 ### Institutional home page 
 [https://www.meganlsmith.org](https://www.meganlsmith.org)

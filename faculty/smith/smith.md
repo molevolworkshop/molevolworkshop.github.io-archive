@@ -7,7 +7,7 @@ permalink: /faculty-smith/
 
 ### Arrival and Departure
 
-TBA, 2026
+May 22 - May 27, 2026
 
 ### Contact Info 
 E-mail: [ms4438@msstate.edu](mailto:ms4438@msstate.edu)

@@ -21,4 +21,4 @@ Address: Current: Mississippi State University
 [https://www.meganlsmith.org](https://www.meganlsmith.org)
 
 ### Resources
-[Machine Learning Tutorial](/faculty/smith/tutorial/Machine_Learning_for_Population_Genetics_V2.ipynb)
+[Machine Learning Tutorial]({{ site.baseurl }}/faculty/smith/tutorial2026.md)

@@ -87,7 +87,7 @@ All sessions are in Loeb G70 (basement of Loeb building)
  10:30 - 12:00 | [Bielawski](/faculty-bielawski/)     | [Intro to codon models: Lecture slides](http://awarnach.mathstat.dal.ca/~joeb/PAML_lab/slides/Bielawski_lecture_PART_2.pdf)
  14:00 - 15:30 | [Chang](/faculty-chang/)             | [Adaptive protein evolution: Introduction]({{ site.baseurl }}/faculty/chang/pdf/BChang_WH_1_2024_compressed_updated.pdf)
  15:30 - 17:00 | [Chang](/faculty-chang/)             | [Adaptive protein evolution: Detecting changes in selection]({{ site.baseurl }}/faculty/chang/pdf/BChang_WH_2_2024_compressed_updated.pdf)
- 19:00 - 20:30 | [Smith](/faculty-smith/)             | [Machine learning and molecular evolution]({{ site.baseurl }}/faculty/smith/pdf/WoodsHole_2026_Smith.pdf)
+ 19:00 - 20:30 | [Smith](/faculty-smith/)             | [Machine Learning in Molecular Evolution]({{ site.baseurl }}/faculty/smith/pdf/WoodsHole_2026_Smith.pdf)
  20:30 - 22:00 | [Smith](/faculty-smith/)             | [Machine learning tutorial](/machine-learning-tutorial/)
  22:00 - 23:30 | MBL Club                             | Social	    
 {:.daily-schedule-std}

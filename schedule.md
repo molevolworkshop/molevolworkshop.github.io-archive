@@ -112,7 +112,7 @@ All sessions are in Loeb G70 (basement of Loeb building)
  10:30 - 12:00 | [Eme](/faculty-eme/)                 | [Deep phylogenomics]({{ site.baseurl }}/faculty/eme/pdf/Phylogenomics_EmeLaura_WoodsHole2026.pdf)
  14:00 - 15:30 | [McTavish](/faculty-mctavish/)       | [Phylogenomics slides]({{ site.baseurl }}/faculty/mctavish/pdf/Genomics_MOLE2026.pdf), [Tree updating lab](https://github.com/snacktavish/Mole2023/blob/master/TreeUpdating.md)
  15:30 - 17:00 | [McTavish](/faculty-mctavish/)       | [Open Tree slides]({{ site.baseurl }}/faculty/mctavish/pdf/OpenTree_MOLE2026.pdf), [Tree comparison lab](https://github.com/snacktavish/Mole2023/blob/master/TreeComparison.md)
- 19:00 - 20:30 | [Knowles](/faculty-knowles/)         | [Evolutionary applications of genomic data](https://lsu.box.com/s/6txwe7pm0o5eth2yg3h0vdbpak9fkow5)
+ 19:00 - 20:30 | [Knowles](/faculty-knowles/)         | [Evolutionary applications of genomic data]({{ site.baseurl }}/faculty/knowles/pdf/Knowles-Woodshole-2026.pdf)
  20:30 - 22:00 | [Knowles](/faculty-knowles/)         | Evolutionary applications of genomic data (cont.)
  22:00 - 23:30 | MBL Club                             | Almost-the-end party
 {:.daily-schedule-std}

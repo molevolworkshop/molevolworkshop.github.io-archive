@@ -1,3 +1,5 @@
+**NOTE:** This repo is archived and contains the contents/history of the MOLE website up until 2026. For the current website repo please see [here](https://github.com/molevolworkshop/molevolworkshop.github.io)
+
 # molevolworkshop.github.io
 
 This repository hosts the Jekyll-based GitHub Pages web site for the
